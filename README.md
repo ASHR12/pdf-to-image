@@ -1,6 +1,6 @@
 # PDF to Image Converter
 
-A simple and user-friendly Python application that converts PDF files to PNG or JPEG images with a web-based interface.
+A simple and user-friendly Python application that converts PDF files to PNG or JPEG images with a web-based interface. This is for testing.
 
 ## Features
 
